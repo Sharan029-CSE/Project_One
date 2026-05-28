@@ -1,4 +1,4 @@
-// hibernate project code practiced by me 
+// bye bye veeremmma
 package controller;
 
 import java.util.ArrayList;
